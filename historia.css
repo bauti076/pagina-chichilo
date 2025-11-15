@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #111;
+}
+img{
+    width: 100%;
+    display: block;
+}
+.opciones{
+    height: 70px;
+    background-color: #006837;
+    color: white;
+
+
+    display: flex;              
+    justify-content: center;    
+    align-items: center;
+    padding-top: 0px;        
+}
+
+.opciones a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5em;
+    font-family: "Libre Bodoni", serif;
+    padding: 10px 40px;         
+    text-align: center;
+
+    display: flex;              
+    justify-content: center;
+    align-items: center;
+}
+#historia{
+     color: #009246;
+}
+#francisco{
+    height: 20%;
+    width: 30%;
+    padding-left: 20px;
+}
+#clientes{
+    height: 20%;
+    width: 30%;
+    padding-left: 20px;
+}
+#maradona{
+    height: 20%;
+    width: 30%;
+    padding-left: 20px;
+}
+.historia1{
+    display: flex;
+    color: white;
+}
+.historia1 h3{
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.historia2{
+    display: flex;
+    color: white;
+}
+.historia2 h3{
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.historia3{
+    display: flex;
+    color: white;
+}
+.historia3 h3{
+    padding-left: 150px;
+    padding-right: 150px;
+}
+h1{
+    text-align: center;
+    color: white;
+}

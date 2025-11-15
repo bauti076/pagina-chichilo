@@ -1,0 +1,152 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #111;
+}
+img{
+    width: 100%;
+    display: block;
+}
+.opciones{
+    height: 70px;
+    background-color: #006837;
+    color: white;
+
+
+    display: flex;              
+    justify-content: center;    
+    align-items: center;
+    padding-top: 0px;        
+}
+
+.opciones a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5em;
+    font-family: "Libre Bodoni", serif;
+    padding: 10px 40px;         
+    text-align: center;
+
+    display: flex;              
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+footer{
+    background-color: rgb(20, 20, 20) ;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+
+}
+section{
+    height: 400px;
+    display: flex;
+  justify-content: center; 
+  align-items: center;     
+  gap: 100px; 
+  
+}
+section img{
+    width:150px ;
+    
+
+}
+figure
+{
+  color: white;
+  font-size: 1.5em;
+
+
+}
+.sabores{
+    color: rgb(173, 173, 173);
+    padding-top: 10px;
+    font-size: 0.7em;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h3{
+
+    text-align: center;
+    color: white;
+}
+.reservas{
+    padding-bottom: 100px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+button{
+    height: 50px;
+    width: 300px;
+    font-size: 20px;
+  font-family: "Libre Bodoni", serif;
+  cursor: pointer;
+}
+footer {
+  background-color: #2f2f2f;
+  color: #fff;
+  padding: 40px 0;
+  font-family: "Bahnschrift", sans-serif;
+  height: 300px;
+}
+
+.footer-contenedor {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 280px;
+  margin: 20px;
+}
+
+.footer-col h4 {
+  color: #6bb8ff;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.footer-col hr {
+  border: none;
+  border-top: 1px solid #555;
+  margin-bottom: 10px;
+}
+
+.footer-col p {
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.footer-redes {
+  margin-top: 15px;
+}
+
+.footer-redes a {
+  color: white;
+  margin-right: 10px;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+
+
+iframe {
+  border-radius: 5px;
+}
+
+

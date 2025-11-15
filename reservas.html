@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reserva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=Cinzel:wght@400..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reservas.css">
+</head>
+<body>
+     <header>
+    <img src="Diseño sin título (3).png" alt="">
+    </header>
+    <div class="opciones">
+        <a  href="index.html">Inicio</a>
+         <a href="menu.html">Menú</a>
+          <a href="momentos.html">Momentos Chichilo</a>
+           <a href="historia.html">Sobre Nosotros</a>
+            <a id="reserva" href="reservas.html">Reservá</a>
+
+    </div>
+
+    <center>
+   <div class="formulario">
+    <form action="script.php" method="post">
+        <label for="nombre">Nombre</label>
+        <br>
+        <input name="nombre" type="text" required>
+        <br>
+         <br>
+        <label for="apellido">Apellido</label>
+        <br>
+        <input name="apellido" type="text" required>
+        <br>
+         <br>
+        <label for="nro_mesa">Nro de mesa</label>
+        <br>
+        <input name="nro_mesa" type="number" max="20" required>
+        <br>
+        <br>
+        <label for="fecha">Fecha</label>
+        <br>
+        <input name="fecha" type="date" required> 
+        <br>
+        <br>
+        <label for="horario">Horario</label>
+        <br>
+        <input name="horario" type="time" minlength="4" required> 
+        <br>
+        <br>
+        <label for="telefono">Telefono</label>
+        <br>
+        <input name="telefono" type="text" maxlength="10" required>
+        <br>
+        <br>
+        <a href="realizada.html"><input id="enviar" type="submit"></a>
+    </form>
+    </div>
+    </center>
+
+</body>
+</html>
